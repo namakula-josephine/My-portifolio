@@ -4,8 +4,8 @@ function Projects() {
       title: "Portfolio Website",
       description: "A personal portfolio to showcase my skills, projects and experience as a developer.",
       tags: ["React", "Tailwind CSS"],
-      github: "https://github.com/namakula-josephine",
-      live: "#",
+      github: "https://github.com/namakula-josephine/My-portifolio",
+      live: "my-portifolio-xi-nine.vercel.app",
     },
     {
       title: "Todoist Integrator",
@@ -16,7 +16,7 @@ function Projects() {
     },
     {
       title: "Joby Auction",
-      description: "A platform for job auctions and bidding, connecting employers with freelancers.",
+      description: "A platform for job auctions and bidding, connecting car buyers with  car sellers. ",
       tags: ["Web App", "Auction System"],
       github: "https://github.com/namakula-josephine",
       live: "https://joby-auction.replit.app",
