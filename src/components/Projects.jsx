@@ -1,13 +1,6 @@
 function Projects() {
   const projects = [
     {
-      title: "Portfolio Website",
-      description: "A personal portfolio to showcase my skills, projects and experience as a developer.",
-      tags: ["React", "Tailwind CSS"],
-      github: "https://github.com/namakula-josephine/My-portifolio",
-      live: "my-portifolio-xi-nine.vercel.app",
-    },
-    {
       title: "Todoist Integrator",
       description: "An application that integrates with Todoist for enhanced task management and productivity.",
       tags: ["JavaScript", "API Integration"],

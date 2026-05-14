@@ -17,11 +17,11 @@ function About() {
       </p>
 
       <div className="flex flex-wrap gap-2 mt-6">
-        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459]">AI and Machine Learning</span>
-        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459]">Full-Stack Development</span>
-        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459]">Python</span>
-        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459]">Cloud Deployments</span>
-        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459]">Finance | Agriculture | Healthcare</span>
+        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459] pdf-pill">AI and Machine Learning</span>
+        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459] pdf-pill">Full-Stack Development</span>
+        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459] pdf-pill">Python</span>
+        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459] pdf-pill">Cloud Deployments</span>
+        <span className="bg-[#EAF3DE] text-[#27500A] text-xs px-3 py-1 rounded-full border border-[#97C459] pdf-pill">Finance | Agriculture | Healthcare</span>
       </div>
     </section>
   )

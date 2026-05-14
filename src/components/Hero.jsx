@@ -1,4 +1,5 @@
 import heroImage from '../assets/phionah.jpeg'
+import { downloadPortfolioPDF } from '../utils/pdfDownload'
 
 function Hero() {
   return (
@@ -14,11 +15,21 @@ function Hero() {
         <p className="text-[#EAF3DE] text-sm mt-3 max-w-lg leading-relaxed">
           Based in Kampala, Uganda. Open to local and remote opportunities.
         </p>
+        <div className="hidden pdf-only mt-5 rounded-xl border border-[#C0DD97]/40 bg-[#12230d] p-4 text-[#EAF3DE] shadow-inner shadow-black/20">
+          <p className="text-sm font-semibold text-[#C0DD97] mb-2">Contact</p>
+          <p className="text-sm leading-relaxed">Email: jnamakula324@gmail.com</p>
+          <p className="text-sm leading-relaxed">Phone: +256 789 366 598</p>
+          <p className="text-sm leading-relaxed">Location: Kampala, Uganda</p>
+        </div>
         <div className="flex gap-3 mt-5 flex-wrap">
-          <a href="/cv.pdf" download className="bg-[#C0DD97] text-[#27500A] px-5 py-2 rounded-lg text-sm font-medium hover:bg-[#aecf7e] transition">
+          <button
+            type="button"
+            onClick={downloadPortfolioPDF}
+            className="bg-[#C0DD97] text-[#27500A] px-5 py-2 rounded-lg text-sm font-medium hover:bg-[#aecf7e] transition no-pdf"
+          >
             Download CV
-          </a>
-          <a href="#contact" className="border border-[#C0DD97] text-[#EAF3DE] px-5 py-2 rounded-lg text-sm hover:bg-[#4a8015] transition">
+          </button>
+          <a href="#contact" className="border border-[#C0DD97] text-[#EAF3DE] px-5 py-2 rounded-lg text-sm hover:bg-[#4a8015] transition no-pdf">
             Contact Me
           </a>
         </div>

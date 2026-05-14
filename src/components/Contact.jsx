@@ -21,19 +21,19 @@ function Contact() {
           <input
             type="text"
             placeholder="Your name"
-            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11]"
+            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11] no-pdf"
           />
           <input
             type="email"
             placeholder="Your email"
-            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11]"
+            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11] no-pdf"
           />
           <textarea
             placeholder="Your message..."
             rows={4}
-            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11] resize-none"
+            className="border border-gray-300 rounded-lg px-4 py-2 text-sm outline-none focus:border-[#3B6D11] resize-none no-pdf"
           />
-          <button className="bg-[#3B6D11] text-white px-6 py-2 rounded-lg text-sm font-medium hover:bg-[#27500A] transition self-start">
+          <button className="bg-[#3B6D11] text-white px-6 py-2 rounded-lg text-sm font-medium hover:bg-[#27500A] transition self-start no-pdf">
             Send Message
           </button>
         </div>
