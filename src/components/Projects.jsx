@@ -1,6 +1,13 @@
 function Projects() {
   const projects = [
     {
+      title: "AgroTrack",
+      description: "A full-stack farm and market management system for tracking crops, harvests, market prices and sales with dashboard charts and full CRUD operations.",
+      tags: ["React", "Node.js", "Express", "PostgreSQL", "JWT", "Recharts"],
+      github: "https://github.com/namakula-josephine",
+      live: "https://agrotrack-ten.vercel.app/",
+    },
+    {
       title: "Todoist Integrator",
       description: "An application that integrates with Todoist for enhanced task management and productivity.",
       tags: ["JavaScript", "API Integration"],
