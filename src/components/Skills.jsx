@@ -2,11 +2,11 @@ function Skills() {
   const skillGroups = [
     {
       title: 'Languages',
-      items: ['Python', 'JavaScript', 'PHP (Laravel)', 'Dart', 'SQL'],
+      items: ['Python', 'JavaScript', 'React', 'PHP (Laravel)', 'Dart', 'SQL'],
     },
     {
       title: 'Frameworks',
-      items: ['Django', 'Flask', 'FastAPI', 'Laravel', 'Flutter', 'Vue', 'WordPress'],
+      items: ['Django', 'Flask', 'FastAPI', 'Laravel', 'Flutter', 'WordPress'],
     },
     {
       title: 'Frontend',
